@@ -25,7 +25,7 @@ Welcome to the jen-chen-2 wiki!
 
 
 <div align="left">
-        <a href="https://www.youtube.com/watch?v=UBbUZgK_Oes">
-                <img src="https://img.youtube.com/vi/UBbUZgK_Oes/0.jpg"style="width:100%;">
+        <a href="https://www.youtube.com/watch?v=ivUb1K0B0zE">
+                <img src="https://img.youtube.com/vi/ivUb1K0B0zE/0.jpg"style="width:100%;">
         </a>
 </div>
